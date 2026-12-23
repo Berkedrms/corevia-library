@@ -1,3 +1,22 @@
+<!-- berkedrms:start -->
+# Corevia Library
+
+**34 ready-to-use profession agents for Claude.**
+
+Claude için 34 hazır meslek ajanı.
+
+| | |
+|---|---|
+| **Maintained here by** | [Berke Durmuş](https://github.com/Berkedrms), Full Stack Developer |
+| **What I use it for** | Starting from a role-specific agent and adjusting it to the job. |
+| **Built on** | Claude Agents Library by [AI Agents Kit](https://www.aiagentskit.com) |
+| **License** | MIT, see [LICENSE](LICENSE) |
+
+The original project's documentation follows.
+
+---
+<!-- berkedrms:end -->
+
 <div align="center">
 
 # 🤖 Claude Agents Library
